@@ -1,3 +1,5 @@
+[English](README.en.md) · **Italiano**
+
 # Distribuzione Defibrillatori — sito web
 
 Sito di **Distribuzione Defibrillatori**: vendita e noleggio di defibrillatori, consulenza e corsi di formazione per aziende, società sportive, condomini, pubblica amministrazione e trasporti.
