@@ -1,0 +1,62 @@
+[
+  {
+    "id": "1",
+    "date": "2026-05-15",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "BLSD",
+    "location": "Cagliari",
+    "seats": 8,
+    "description": "Basic Life Support Defibrillation. Certificazione IRComunità."
+  },
+  {
+    "id": "2",
+    "date": "2026-05-22",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "Primo Soccorso Aziendale",
+    "location": "Cagliari",
+    "seats": 6,
+    "description": "Formazione obbligatoria per addetti al primo soccorso aziendale."
+  },
+  {
+    "id": "3",
+    "date": "2026-06-05",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "Disostruzione Vie Aeree",
+    "location": "Cagliari",
+    "seats": 10,
+    "description": "Manovre salvavita per adulti, bambini e lattanti."
+  },
+  {
+    "id": "4",
+    "date": "2026-06-12",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "Antincendio Livello 2",
+    "location": "Cagliari",
+    "seats": 8,
+    "description": "Prevenzione incendi e gestione delle emergenze."
+  },
+  {
+    "id": "5",
+    "date": "2026-06-20",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "BLSD",
+    "location": "Online",
+    "seats": 12,
+    "description": "Corso BLSD in modalità online con sessione pratica programmata."
+  },
+  {
+    "id": "6",
+    "date": "2026-07-03",
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "name": "Primo Soccorso Aziendale",
+    "location": "Cagliari",
+    "seats": 6,
+    "description": "Formazione obbligatoria per addetti al primo soccorso aziendale."
+  }
+]

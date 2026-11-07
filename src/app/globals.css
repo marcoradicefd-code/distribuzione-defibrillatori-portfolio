@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-nero-hero: #0A0A0A;
+  --color-rosso: #6B0020;
+  --color-rosso-cartier: #6B0020;
+  --color-bianco-sezione: #F5F5F7;
+  --color-grigio-titanio: #6E6E73;
+  --color-grigio-titanio-light: #9CA0A6;
+  --color-testo-chiaro: #1D1D1F;
+  --color-testo-scuro: #FFFFFF;
+  --color-giallo-dae: #D4EE00;
+  --color-card-scura: #1C1C1E;
+  --color-bordo-card: #E5E5E5;
+  --font-barlow: var(--font-barlow-sans);
+  --font-barlow-condensed: var(--font-barlow-cond);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: var(--font-barlow), Arial, Helvetica, sans-serif;
+  background: #0A0A0A;
+  color: #FFFFFF;
+  font-size: 16px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Eyebrow label utility */
+.eyebrow {
+  font-family: var(--font-barlow-condensed), Arial, sans-serif;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Animations */
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease both;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.6s ease both;
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-slide-down {
+  animation: slide-down 0.3s ease-out both;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.animate-modal-in {
+  animation: modal-in 0.2s ease-out both;
+}
+
+/* Scroll-triggered fade-in */
+.scroll-fade {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-fade.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Premium card hover: lift + red border */
+.card-premium {
+  transition: transform 0.4s ease-out, border-color 0.4s ease-out, box-shadow 0.4s ease-out;
+  will-change: transform;
+}
+.card-premium:hover {
+  transform: translateY(-4px);
+  border-color: #6B0020 !important;
+}
+
+/* Navbar link animated underline */
+.nav-link {
+  position: relative;
+  display: inline-block;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #6B0020;
+  transition: width 0.3s ease-out;
+}
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Premium CTA button border */
+.cta-premium {
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+}
+
+/* Editorial portrait filter */
+.editorial-photo {
+  filter: grayscale(10%) contrast(1.05);
+}
+
+/* Map: grayscale by default, color on hover */
+.map-container iframe {
+  filter: grayscale(100%) contrast(1.1);
+  transition: filter 0.5s ease;
+}
+.map-container:hover iframe {
+  filter: grayscale(0%);
+}
+
+/* Marquee autoscroll infinito */
+@keyframes marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.marquee-track {
+  animation: marquee-scroll 50s linear infinite;
+  will-change: transform;
+}
+.marquee-mask:hover .marquee-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+}

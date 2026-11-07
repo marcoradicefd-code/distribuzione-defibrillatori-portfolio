@@ -1,0 +1,1109 @@
+{
+  "redirects": [
+    {
+      "source": "/blog/defibrillatore-obbligatorio-in-azienda",
+      "destination": "/blog/defibrillatore-azienda-vantaggi-inail",
+      "permanent": true
+    },
+    {
+      "source": "/noleggio",
+      "destination": "/noleggio-defibrillatore",
+      "permanent": true
+    },
+    {
+      "source": "/chi-sono",
+      "destination": "/chi-siamo",
+      "permanent": true
+    },
+    {
+      "source": "/coronavirus",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/corsi-blsd",
+      "destination": "/formazione",
+      "permanent": true
+    },
+    {
+      "source": "/dona-un-dae",
+      "destination": "/consulenza",
+      "permanent": true
+    },
+    {
+      "source": "/dott-maurizio-cecchini",
+      "destination": "/chi-siamo",
+      "permanent": true
+    },
+    {
+      "source": "/home-dd",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/mepa",
+      "destination": "/pubblica-amministrazione",
+      "permanent": true
+    },
+    {
+      "source": "/portale-italiano-cardioprotezione",
+      "destination": "/chi-siamo",
+      "permanent": true
+    },
+    {
+      "source": "/testimonianze",
+      "destination": "/#testimonials",
+      "permanent": true
+    },
+    {
+      "source": "/anche-la-stampa-deve-comunicare-limportanza-della-cultura-della-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/su-la-donna-sarda-energia-per-il-cuore-un-passo-avanti-per-cardioproteggere-le-aziende",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/per-prendermi-cura-dei-vostri-cuori-mi-avvalgo-della-massima-eccellenza-tecnologica",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/accordo-tra-il-vice-presidente-del-sindacato-italiano-balneari-dott-alberto-bertolotti-e-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/grazie-prof-maurizio-cecchini",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/limportanza-dellimpedenza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ma-se-uso-il-defibrillatore-prendo-la-scossa-nooooo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cardio-protezione-aziendale",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/sempre-rapportato-i-miei-campioni-speciali",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cuori-infranti-noi-vi-salveremo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-dae-a-partire-da-23-euro-al-mese-si-puo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/differenza-tra-arresto-cardiaco-e-infarto",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-cultura-ci-salvera",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/paolo-laudicina-coop-il-ponte-anche-noi-a-favore-della-cardioprotezione-insieme-ai-progetti-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/mirko-bertolucci-in-italia-manca-la-cultura-dello-sport-la-cardioprotezione-e-fondamentale",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/gabriele-asunis-campione-di-pattinaggio-artistico-con-simona-buono-perche-anche-nel-nostro-sport-la-cardioprotezione-e-fondamentale",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/anche-luigi-martines-direttore-generale-onda-energia-sposa-il-progetto-di-cardioprotezione-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/alberto-borsetti-presidente-msp-sardegna-anche-lo-sport-amatoriale-insieme-al-progetto-di-cardioprotezione-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lufficio-stampa-di-onda-energia-parla-della-partnership-sui-progetti-di-cardioprotezione-di-simona-buono-in-tutta-italia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/maurizio-cecchini-e-la-partnership-con-simona-buono-via-libera-alla-cardioprotezione-dello-stabilimento-balneare-sardegna",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/simona-buono-consulente-sulla-cardiosicurezza-al-festival-mondiale-della-robotica",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ylenia-bachini-la-cardioprotezione-e-fondamentale-nello-sport-grazie-a-simona-buono-per-aver-scosso-le-nostre-coscienze",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/tony-cardella-asd-kilroy-team-palermo-tanta-ignoranza-in-giro-ecco-perche-la-consulenza-di-simona-buono-fondamentale-per-una-cardioprotezione-allavanguardia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/don-pietro-borrotzu-il-futuro-e-gia-presente-nello-sport-si-chiama-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/danilo-cacciuto-mai-scherzare-sulla-sicurezza-e-ora-anche-le-mie-strutture-sono-cardioprotette-grazie-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/anche-lo-stabilimento-e-il-ristorantepizzeria-nora-beach-cardioprotetto-grazie-alla-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lodontoiatra-riccardo-luisi-un-defibrillatore-per-tutti-in-memoria-di-mio-padre",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/dallasd-dym-la-richiesta-di-aiuto-le-istituzioni-stiano-vicine-a-tutte-le-societa-sportive-nel-campo-della-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/andrea-orecchioni-ristorante-la-scogliera-in-sardegna-ma-piu-genericamente-in-italia-la-cultura-della-cardioprotezione-sta-iniziando-ad-affermarsi",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lasd-gruppo-sport-lieben-cardioprotegge-la-propria-realta-e-affida-la-consulenza-della-messa-in-sicurezza-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/stefano-carta-eos-village-grazie-alla-consulenza-di-simona-buono-la-cardioprotezione-e-di-qualita-nelle-nostre-strutture",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/antonio-di-criscienzo-grazie-a-simona-buono-anche-il-nostro-circolo-canottieri-sabaudia-e-una-realta-cardioprotetta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/andrea-maisto-asd-beach-tennis-civitavecchia-orgogliosi-di-aver-cardioprotetto-la-nostra-struttura-salvare-vite-umane-non-ha-prezzo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/pisa-ignoti-rubano-un-defibrillatore-limprenditrice-cagliaritana-simona-buono-in-72-ore-ne-regala-uno-nuovo-di-zecca-la-notizia-anche-su-il-tirreno-e-la-nazione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/pisa-invito-prestigioso-al-festival-internazionale-della-robotica-per-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/stefano-correggia-active-club-con-herbalife-e-grazie-alla-consulenza-di-simona-buono-uniamo-forma-fisica-alimentazione-e-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/adriano-amari-asd-kkien-budo-club-anche-nel-mondo-delle-arti-marziali-e-fondamentale-la-prevenzione-e-la-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/giuseppe-scarparo-asd-lo-spazio-156-fattiditango-la-cardioprotezione-e-fondamentale-quanto-tempo-ho-perso-inutilmente",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/valentino-cioffi-associazione-falchi-del-pollino-anche-i-piccoli-centri-hanno-bisogno-di-essere-cardioprotetti",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/alla-clinica-del-sale-eleonora-cappelletti-installa-il-dae-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/brescia-bimbo-in-lotta-per-la-sua-cardiopatia-simona-buono-gli-dona-un-defibrillatore",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/pisa-limprenditrice-cagliaritana-simona-buono-mette-in-pratica-il-give-back-ne-parla-la-stampa",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/pisa-lodontoiatra-riccardo-luisi-dona-un-secondo-defibrillatore-stavolta-a-una-scuola-di-danza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cagliari-il-dae-di-simona-buono-arriva-anche-nella-palestra-di-taekwondo-di-alessio-giacomini",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/con-il-cuore-non-si-scherza-il-cardiologo-giorgio-ventura-cardioprotegge-la-sua-struttura-con-il-dae-di-simona-buono",
+      "destination": "/blog/con-il-cuore-non-si-scherza-il-cardiologo-giorgio-ventura-cardioprotegge-la-sua-struttura-con-il-dae-di-simona-buono",
+      "permanent": true
+    },
+    {
+      "source": "/pomezia-stefania-padula-presidentessa-della-societa-indomita-pomezia-di-calcio-cardioprotegge-i-suoi-calciatori",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lillustre-societa-sportiva-piemonte-sport-1963-ha-cardioprotetto-i-propri-impianti-sportivi-affidandosi-alla-distribuzione-defibrillatori-com",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-presidente-del-varese-calcio-affida-a-simona-buono-la-messa-in-cardiosicurezza-della-realta-sportiva",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/sport-la-asd-centro-studi-a-passo-di-danza-sceglie-la-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/13561-2",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/milazzo-silvia-fiduli-per-il-benessere-dei-tesserati-della-morgan-ecco-a-voi-il-mio-pilates-cardioprotetto-da-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/limprenditore-stefano-pelusi-cardioprotegge-unyka-nuova-palestra-basata-sulleccellenza-tecnologica-a-cagliari-grazie-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/successo-per-i-corsi-bls-d-a-guspini-dove-il-dae-di-simona-buono-ha-salvato-la-vita-a-un-giovane-ragazzo-sardo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-titolare-di-vemial-sport-ad-acri-cardioprotegge-la-sua-palestra-affidandisi-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/i-noti-imprenditori-alessio-broccoli-e-maddalena-tessitore-proprietari-anche-di-dogana-golosa-scelgono-il-dae-di-simona-buono",
+      "destination": "/blog/i-noti-imprenditori-alessio-broccoli-e-maddalena-tessitore-proprietari-anche-di-dogana-golosa-scelgono-il-dae-di-simona-buono",
+      "permanent": true
+    },
+    {
+      "source": "/mondo-volley",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-dae-di-simona-buono-scende-in-campo-anche-a-napoli",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-di-simona-buono-approda-al-vertical-expression-studio-di-moncalieri",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ristoranti-del-%e2%99%a5-nuovo-obbligo-per-la-dotazione-dei-dae",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/su-tzilleri-e-su-doge-il-ristorante-cardioprotetto-di-claudio-ara",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-blue-summer-ranch-asd-e-cardioprotetta-con-simona-buono-tempi-rapidi-e-affidabilita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/milano-la-crossfit-peschiera-borromeo-sceglie-il-defibrillatore-di-simona-buono-con-lei-assistenza-e-servizi-impareggiabili",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-scuola-calcio-messina-sud-si-affida-a-simona-buono-mi-hanno-consigliato-la-sua-consulenza-trattativa-veloce-e-ottime-competenze",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/13596-2",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/le-nostre-interviste-sulla-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/arriva-il-dae-alla-pompei-wellness-concept-abbiamo-scelto-il-meglio",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/limportanza-dei-defibrillatori-pubblici",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-cardioprotezione-alla-portata-di-tutti-il-professor-maurizio-cecchini-massimo-esperto-del-settore-a-villa-san-pietro",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lo-zodiaco-ristorante-cardioprotetto-col-defibrillatore-mio-fratello-sarebbe-ancora-qui-con-me",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/villa-san-pietro-prima-pro-loco-sarda-cardioprotetta-da-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/parliamo-di-dilapay",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/simona-buono-stupiti-da-velocita-e-professionalita-del-servizio",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/laquila-citta-cardioprotetta-due-defibrillatori-a-servizio-della-comunita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lassociazione-sportiva-selinunte-cardioprotetta-da-simona-buono-un-defibrillatore-salva-la-vita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/villa-san-pietro-cardioprotetta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/da-marino-al-st-remy-cardioprotetto",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/alfio-bardolla-parla-di-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-laboratorio-dna-prolife-di-firenze-cardioprotetto-la-consulenza-di-simona-e-stata-vitale",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cardioprotezione-e-buon-senso-il-defibrillatore-di-simona-buono-arriva-allaccademia-artefonia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/ottimo-prodotto-e-servizio-eccellente-wefit-si-affida-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-villa-resort-castidias-e-cardioprotetto-da-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/gentilezza-disponibilita-e-professionalita-simona-buono-cardioprotegge-giamax",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-scuola-di-arti-marziali-ardues-dojo-si-affida-a-simona-buono-e-la-piu-preparata-nel-suo-campo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-di-simona-buono-arriva-al-rimini-ballet-studio",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/silvia-storari-campionessa-mondiale-di-beach-tennis-e-portavoce-a-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/scandicci-video-racconto-del-corso-di-primo-soccorso-per-40-farmacie",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-consulenza-di-simona-buono-porta-il-professor-maurizio-cecchini-a-scandicci-per-divulgare-la-cultura-delle-defibrillazione-precoce-alle-farmacie-alphega-del-gruppo-alliance-healthcare",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/milano-allo-studio-relab-arriva-il-defibrillatore-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/sesta-godano-cardioprotetta-grazie-alla-farmacia-panella-e-alla-consulenza-a-simona-buono-un-defibrillatore-puo-fare-la-differenza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/simona-buono-ospite-della-aladin-business-radio",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-consulenza-di-simona-buono-per-cardioproteggere-i-condomini",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-cardioprotezione-pubblica-nello-sport-intervista-a-simona-buono-su-il-calcio-on-the-road",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/a-costa-rei-il-primo-condominio-cardioprotetto-del-sud-sardegna-il-free-beach-di-andrea-grosso",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-consulenza-di-simona-buono-scelta-dallaccademia-discipline-sportive-in-provincia-di-napoli",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/consulenza-indispensabile-il-dae-arriva-al-campo-di-calcio-dellasd-latignano-2005",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/unopportunita-in-piu-per-salvare-delle-vite-lasd-venditti-dance-studio-di-aprilia-e-cardioprotetta-con-la-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/torre-del-greco-anche-lasd-energym-sceglie-la-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/asd-santelena-quartu-cardioprotetta-felici-di-aver-scelto-la-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/gentilezza-precisione-e-chiarezza-la-consulenza-di-simona-buono-conquista-lasd-willpower",
+      "destination": "/blog/gentilezza-precisione-e-chiarezza-la-consulenza-di-simona-buono-conquista-lasd-willpower",
+      "permanent": true
+    },
+    {
+      "source": "/un-defibrillatore-al-servizio-di-rosignano-lasd-hard-work-gym-si-affida-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/consulenza-da-5-stelle-lisola-felice-e-lisola-spartana-di-taranto-sono-ora-cardioprotette",
+      "destination": "/blog/consulenza-da-5-stelle-lisola-felice-e-lisola-spartana-di-taranto-sono-ora-cardioprotette",
+      "permanent": true
+    },
+    {
+      "source": "/milano-il-catlike-dance-studio-sceglie-la-consulenza-di-simona-buono-risposta-pronta-chiarezza-e-precisione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-arriva-anche-allasd-ginnastica-sestu-consulenza-chiara-ed-essenziale",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/danza-e-cultura-in-sicurezza-lasdc-dietro-le-quinte-di-catania-si-cardioprotegge",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cagliari-cardioprotetto-il-centro-studi-petrarca-un-buon-esempio-per-gli-imprenditori-e-le-pa-cittadine",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/soddisfatti-a-360-gradi-anche-la-palestra-360-fitness-club-di-giarre-si-affida-a-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lasd-sport-wellness-di-cagliari-e-ora-cardioprotetta-non-farlo-e-da-irresponsabili",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/chiavari-calcio-giovani-2010-e-cardioprotetta-con-simona-dialogo-ed-efficienza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cardioproteggersi-con-simona-buono-e-la-scelta-piu-giusta-lesperienza-dellasd-stonetown",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/a-genova-e-lavagna-cardioprotette-le-due-farmacie-della-dottoressa-franchelli",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/conoscenza-e-professionalita-cardio-tonic-di-antonio-lo-piparo-sceglie-la-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/bosa-un-defibrillatore-a-bordo-per-salvare-delle-vite-planargia-in-movimento-di-gabriele-piras-e-cardioprotetta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/fare-di-piu-per-la-comunita-a-nuoro-un-seminario-sulla-cardioprotezione-4-defibrillatori-donati-alla-citta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-nuovo-defibrillatore-per-perugia-basket-simona-buono-consulenza-esaustiva-e-tempestiva",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/como-danyrobydance-e-cardioprotetta-con-simona-buono-una-consulenza-bellissima-piacevole-e-consapevole",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/tre-defibrillatori-allacd-gescal-2008-di-pozzuoli-lunica-scelta-possibile",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/consulenza-perfetta-simona-buono-cardioprotegge-one-fitness-club-a-roma",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-sicurezza-dei-nostri-soci-prima-di-tutto-a-torino-argea-martial-arts-si-cardioprotegge-con-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/con-il-dae-possiamo-fare-la-differenza-a-rozzano-cardioprotetta-crossfit-2-pairs",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/caserta-il-defibrillatore-arriva-alla-royal-dance-academy-con-simona-buono-fare-il-possibile-per-salvare-delle-vite-e-semplice-e-piacevole",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cardioproteggersi-significa-amare-e-rispettare-la-propria-attivita-il-defibrillatore-arriva-allasd-united-boys-di-napoli",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/nuovo-dealer-di-distribuzione-defibrillatori-sigla-laccordo-per-la-regione-toscana",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/mc-wellness-il-club-di-lissone-e-cardioprotetto",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lasd-fast-training-e-cardioprotetta-la-serenita-di-godersi-lo-sport",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/come-sconfiggere-la-paura-di-pigiare-un-tasto-60-farmacisti-alliance-healthcare-formati-dal-professor-cecchini-e-da-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-nuovo-defibrillatore-pubblico-per-il-quartiere-del-sole-prosegue-il-progetto-quartiere-del-cuore-dellassociazione-atuamentu",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/roma-la-nutrizionista-ethel-cogliani-e-il-suo-staff-sono-cardioprotetti-il-defibrillatore-e-una-risorsa-in-piu",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/anzio-sempre-piu-cardioprotetta-il-defibrillatore-arriva-al-bar-limbarcadero-una-consulenza-da-10-e-lode",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-magazine-acqua-sapone-parla-di-noi",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/non-solo-cardioprotetti-ma-anche-piu-consapevoli-alla-combritas-srl-due-nuovi-defibrillatori",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/natura-avventura-e-sicurezza-il-lake-ranch-di-verbania-e-cardioprotetto",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lecce-un-defibrillatore-per-la-scuola-di-arti-marziali-dojo-arashi-e-per-il-paese-di-san-cesario",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/laquila-tra-rinascita-e-defibrillazione-precoce-simona-buono-scelta-per-cardioproteggere-la-citta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-scossa-bbona-la-consapevolezza-vitale-di-240-studenti-de-laquila",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/roma-la-palestra-master-functional-training-cardioprotetta-e-consapevole-la-consulenza-di-simona-precisa-e-informativa",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/anzio-due-defibrillatori-al-ristorante-romolo-al-porto-consulenza-illuminante",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/piu-dae-negli-stabilimenti-balneari-il-sib-e-simona-buono-ancora-uniti-per-rendere-le-spiagge-piu-sicure",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/roma-l-asd-nbd-over-limit-sceglie-la-consulenza-di-simona-buono-completa-ed-efficace",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-defibrillatore-per-fotodinamico-simona-buono-la-ferrari-dei-defibrillatori",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/lodi-ac-finance-e-cardioprotetta-grazie-a-simona-non-abbiamo-piu-paura-del-defibrillatore",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/laquila-grazie-allassociazione-azimut-13-defibrillatori-pubblici-e-centinaia-di-giovani-formati-al-blsd-essenziale-la-collaborazione-di-simona-buono-e-del-professor-cecchi",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/simona-buono-cardioprotegge-le-spiagge-della-toscana-un-defibrillatore-per-il-green-bay-di-cala-galera",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-di-simona-buono-al-platano-hotel-efficienza-e-determinazione-una-boccata-daria-fresca-nel-panorama-sardo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cesena-villa-arco-una-delle-60-farmacie-alliance-healthcare-cardioprotette-da-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cagliari-mia-e-la-prima-bambina-sarda-ad-effettuare-il-test-sierologico-covid",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-altro-defibrillatore-per-le-farmacie-di-rimini-anche-via-covignano-e-cardioprotetta",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/siniscola-su-entu-watersport-cardioprotegge-la-spiaggia-di-santa-lucia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-gruppo-abbi-dona-un-craniotomo-allospedale-san-francesco-di-nuoro",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-sicurezza-e-tutto-un-altro-defibrillatore-per-lasd-energy-calcio-san-cesareo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-arriva-allassociazione-primavera-forense-simona-buono-una-garanzia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/due-associazioni-sportive-unite-allinsegna-della-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-punto-di-forza-della-consulenza-di-simona-limmediatezza-della-sua-assistenza-il-dae-muletto-arriva-a-la-maddalena",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/se-ce-un-defibrillatore-ti-salvi-o-puoi-salvare-prosegue-la-campagna-di-sensibilizzazione-del-gruppo-sda-acquasapone-per-linstallazione-dei-defibrillatori-pubblic",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-sindacato-della-polizia-di-stato-silp-cgil-dona-al-vii-reparto-volo-polizia-di-stato-di-oristano-sardegna-il-defibrillatore-affidandosi-alla-consulenza-di-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/n-defibrillatore-professionale-per-i-cavalieri-del-soccorso-di-viterbo-simona-buono-disponibile-e-umana",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/in-via-sassari-il-primo-sexy-shop-cardioprotetto-in-italia-e-in-sardegna-salvatore-monni-un-gesto-che-spero-possa-essere-copiato-da-tantissimi-commercianti",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-nuovo-defibrillatore-per-lasd-triathlon-villacidro-per-i-nostri-atleti-vogliamo-il-meglio-ecco-perche-abbiamo-scelto-simona",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/inclusione-aggregazione-sicurezza-un-defibrillatore-per-lo-special-olympics-team-dellaquila",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/obbligo-di-legge-del-defibrillatore-nelle-asd",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/avvicinare-gli-studenti-alla-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/a-scuola-di-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-defibrillatore-antifurto-per-la-citta-di-pisa",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/defibrillatori-e-ristorazione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/solidarieta-senza-confini-le-marche-chiamano-la-sardegna-risponde-un-ventilatore-polmonare-contro-il-coronavirus-per-lospedale-di-senigallia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-volontariato-ai-tempi-del-coronavirus",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-generosita-degli-imprenditori-della-valtellina-al-morelli-di-sondalo-un-nuovo-respiratore",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/youtg-net-intervista-simona-buono-fornitrice-dei-5-ventilatori-polmonari-donati-da-massimo-cellino-al-ss-trinita-di-cagliari",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/un-nuovo-ecografo-al-santissima-trinita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/i-clienti-crai-donano-un-nuovo-ecografo-al-san-martino-di-oristano",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/servizio-a-domicilio-di-test-rapido-covid-19",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/test-rapido-covid-19-per-la-polisportiva-olimpia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/rapid-test-covid-19-prosegue-il-servizio-a-domicilio",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/due-ventilatori-polmonari-per-lospedale-civico-di-brescia",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/i-furbetti-ai-tempi-del-coronavirus-il-racconto-dellimprenditrice-sarda-simona-buono",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/cardioprotezione-nelle-aziende-un-defibrillatore-per-la-bauer",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-generosita-di-sardegnavapore-nuovi-dispositivi-contro-il-covid-19-per-il-ss-trinita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/nautica-e-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/dal-billionaire-al-test-covid-risultato-negativo",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/test-covid-in-azienda",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-polisportiva-olimpia-onlus-e-ancora-una-volta-covid-free",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/crai-dona-un-ecografo-allospedale-di-palestrina-di-roma",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/noleggiare-un-defibrillatore-lesperienza-di-una-scuola-di-danza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/kickboxing-cuore-e-cardioprotezione",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/test-covid-iniziare-la-scuola-in-serenita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/defibrillatori-mascherine-e-rapid-test-covid-per-chi-ha-a-cuore-la-propria-attivita",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/tutelare-le-aziende-test-sierologici-e-salivari-mascherine-ffp2-e-chirurgiche-medicali-type-iir",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/il-defibrillatore-di-simona-buono-salva-unaltra-vita-a-pisa",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/la-consulenza-di-simona-buono-in-dab-eccellente-limpegno-dellimportante-azienda-di-distributori-automatici",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/al-centro-ippico-san-simone-arriva-il-defibrillatore",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/nuragus-da-il-via-al-progetto-pad-pubblico-accesso-al-defibrillatore",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/les-chic-fruit-dona-un-defibrillatore-al-comune-di-villasimius",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/a-costa-rei-il-primo-defibrillatore-pubblico",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/category/news",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/category/in-evidenza",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/category/senza-categoria",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/category/:slug*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/tag/:slug*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/author/:slug*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:month(\\d{2})",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/:year(\\d{4})/:month(\\d{2})/:day(\\d{2})",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/uploads/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/xmlrpc.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-cron.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/readme.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/license.txt",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
+}
